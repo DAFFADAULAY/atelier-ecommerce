@@ -79,7 +79,7 @@ http://localhost/atelier/
    - Buat user MySQL dan assign ke database
 3. Import `schema.sql` via **phpMyAdmin**
 4. Edit `includes/db.php` dengan kredensial hosting Anda
-5. Akses via `https://domainkamu.com/atelier/`
+5. Akses via `(https://rosybrown-rhinoceros-489159.hostingersite.com/index.php)`
 
 ---
 
